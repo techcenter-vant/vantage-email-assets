@@ -1,0 +1,1 @@
+# vantage-email-assets
